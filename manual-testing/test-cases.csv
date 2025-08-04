@@ -1,0 +1,83 @@
+Test Case ID,Test Case Description,Module,Priority,Preconditions,Test Steps,Expected Result,Actual Result,Status,Comments
+TC001,Verify user can successfully register with valid credentials,User Registration,High,"1. Application is accessible
+2. Registration page is available","1. Navigate to registration page
+2. Enter valid first name 'John'
+3. Enter valid last name 'Doe'
+4. Enter valid email 'john.doe@email.com'
+5. Enter valid password 'Password123!'
+6. Confirm password 'Password123!'
+7. Click Register button","User should be successfully registered and redirected to login page or dashboard",,Pass,
+TC002,Verify registration fails with invalid email format,User Registration,High,"1. Application is accessible
+2. Registration page is available","1. Navigate to registration page
+2. Enter valid first name 'John'
+3. Enter valid last name 'Doe'
+4. Enter invalid email 'johndoe@invalid'
+5. Enter valid password 'Password123!'
+6. Confirm password 'Password123!'
+7. Click Register button","Error message should display 'Please enter a valid email address'",,Pass,
+TC003,Verify login with valid credentials,User Authentication,High,"1. Application is accessible
+2. User account exists with credentials: email='john.doe@email.com', password='Password123!'","1. Navigate to login page
+2. Enter email 'john.doe@email.com'
+3. Enter password 'Password123!'
+4. Click Login button","User should be successfully logged in and redirected to dashboard",,Pass,
+TC004,Verify login fails with invalid credentials,User Authentication,High,"1. Application is accessible
+2. Login page is available","1. Navigate to login page
+2. Enter email 'invalid@email.com'
+3. Enter password 'wrongpassword'
+4. Click Login button","Error message should display 'Invalid email or password'",,Pass,
+TC005,Verify password reset functionality,User Authentication,Medium,"1. Application is accessible
+2. User account exists","1. Navigate to login page
+2. Click 'Forgot Password' link
+3. Enter registered email address
+4. Click 'Send Reset Link' button
+5. Check email for reset link
+6. Click reset link in email
+7. Enter new password
+8. Confirm new password
+9. Submit form","Password should be successfully reset and user should be able to login with new password",,Pass,
+TC006,Verify product search with valid keyword,Product Search,High,"1. User is logged in
+2. Product catalog is available","1. Navigate to product search page
+2. Enter keyword 'laptop' in search box
+3. Click Search button or press Enter","Search results should display relevant products containing 'laptop'",,Pass,
+TC007,Verify product search with no results,Product Search,Medium,"1. User is logged in
+2. Product catalog is available","1. Navigate to product search page
+2. Enter keyword 'xyznoproduct' in search box
+3. Click Search button or press Enter","Message should display 'No products found for your search'",,Pass,
+TC008,Verify add product to cart functionality,Shopping Cart,High,"1. User is logged in
+2. Products are available in catalog","1. Navigate to product catalog
+2. Select a product
+3. Choose quantity (e.g., 2)
+4. Click 'Add to Cart' button","Product should be added to cart with correct quantity and cart count should update",,Pass,
+TC009,Verify remove product from cart,Shopping Cart,High,"1. User is logged in
+2. Cart contains at least one product","1. Navigate to shopping cart
+2. Locate product in cart
+3. Click 'Remove' button next to product","Product should be removed from cart and total amount should update accordingly",,Pass,
+TC010,Verify checkout process with valid payment,Checkout,High,"1. User is logged in
+2. Cart contains products
+3. Valid payment method available","1. Navigate to shopping cart
+2. Click 'Proceed to Checkout'
+3. Verify shipping address
+4. Select payment method
+5. Enter payment details
+6. Click 'Place Order'","Order should be successfully placed and confirmation page should display with order number",,Pass,
+TC011,Verify checkout fails with invalid payment details,Checkout,High,"1. User is logged in
+2. Cart contains products","1. Navigate to shopping cart
+2. Click 'Proceed to Checkout'
+3. Verify shipping address
+4. Select payment method
+5. Enter invalid card number '1234567890123456'
+6. Click 'Place Order'","Error message should display 'Invalid payment details. Please check your card information.'",,Pass,
+TC012,Verify user profile update functionality,User Profile,Medium,"1. User is logged in
+2. Profile page is accessible","1. Navigate to user profile page
+2. Update first name to 'Jane'
+3. Update phone number to '+1234567890'
+4. Click 'Save Changes' button","Profile should be updated successfully and confirmation message should display",,Pass,
+TC013,Verify logout functionality,User Authentication,High,"1. User is logged in","1. Click on user profile menu
+2. Click 'Logout' option","User should be logged out and redirected to login page",,Pass,
+TC014,Verify product filtering by category,Product Catalog,Medium,"1. User is logged in
+2. Product catalog contains multiple categories","1. Navigate to product catalog
+2. Select 'Electronics' category filter
+3. Apply filter","Only products from 'Electronics' category should be displayed",,Pass,
+TC015,Verify product sorting by price,Product Catalog,Medium,"1. User is logged in
+2. Product catalog is available","1. Navigate to product catalog
+2. Select 'Price: Low to High' from sort dropdown","Products should be sorted in ascending order by price",,Pass,

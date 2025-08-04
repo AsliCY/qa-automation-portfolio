@@ -1,0 +1,13 @@
+{
+  "reporterEnabled": "mochawesome, allure-mocha",
+  "mochawesomeReporterOptions": {
+    "reportDir": "cypress/reports/mochawesome-report",
+    "overwrite": false,
+    "html": true,
+    "json": true,
+    "timestamp": "mmddyyyy_HHMMss"
+  },
+  "allureMochaReporterOptions": {
+    "resultsDir": "allure-results"
+  }
+}

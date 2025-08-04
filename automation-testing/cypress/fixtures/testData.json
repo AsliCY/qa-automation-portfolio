@@ -1,0 +1,56 @@
+{
+  "validUser": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@test.com",
+    "password": "Password123!"
+  },
+  "invalidUser": {
+    "email": "invalid@email",
+    "password": "weak"
+  },
+  "products": [
+    {
+      "name": "Build your own computer",
+      "category": "Computers"
+    },
+    {
+      "name": "Digital Storm VANQUISH 3 Custom Performance PC",
+      "category": "Computers"
+    }
+  ],
+  "apiTestData": {
+    "validPet": {
+      "id": 12345,
+      "category": {
+        "id": 1,
+        "name": "Dogs"
+      },
+      "name": "TestDog",
+      "photoUrls": ["string"],
+      "tags": [
+        {
+          "id": 1,
+          "name": "friendly"
+        }
+      ],
+      "status": "available"
+    },
+    "updatedPet": {
+      "id": 12345,
+      "category": {
+        "id": 1,
+        "name": "Dogs"
+      },
+      "name": "UpdatedTestDog",
+      "photoUrls": ["string"],
+      "tags": [
+        {
+          "id": 1,
+          "name": "friendly"
+        }
+      ],
+      "status": "sold"
+    }
+  }
+}
